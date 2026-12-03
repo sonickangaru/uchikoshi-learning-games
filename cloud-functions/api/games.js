@@ -1,20 +1,9 @@
 import { getStore } from "@edgeone/pages-blob";
-import { addNovemberGames } from "../../catalog/november-2026.js";
+import { APPROVED_KEY, readApproved, subjectNames } from "../../catalog/approved.js";
 
-const APPROVED_KEY = "games-2026-11.json";
-
-const SUBJECTS = new Set([
-  "japanese","social","math","science","music","art","pe","tech_home","english"
-]);
+const SUBJECTS = new Set(Object.keys(subjectNames));
 const FEEDBACK_KINDS = new Set(["fun","learn","request","bug"]);
 const MAX_FEEDBACK = 3000;
-
-const SEED = [
-  {id:"ion-battle",title:"イオンカードゲーム",icon:"🧪",subject:"science",creator:"打越T",description:"イオンを組み合わせ、完成物をつくって戦うカードゲーム。",url:"",isNew:false,approvedAt:1},
-  {id:"busshitsu-lab",title:"物質追究ラボ",icon:"🔬",subject:"science",creator:"打越T",description:"実験・推理・研究をくり返して、謎の物質を追究する。",url:"",isNew:false,approvedAt:2},
-  {id:"science-breakers",title:"サイエンスブレーカー",icon:"💥",subject:"science",creator:"打越T",description:"問題を解いて報酬を獲得し、科学の世界を攻略する。",url:"",isNew:false,approvedAt:3},
-  {id:"force-lab",title:"力の矢印ゲーム",icon:"🏹",subject:"science",creator:"打越T",description:"作用点・向き・大きさを見抜いて、力を矢印で表そう。",url:"",isNew:false,approvedAt:4}
-];
 
 function out(data,status=200){
   return new Response(JSON.stringify(data),{
@@ -80,16 +69,6 @@ function publicGame(g){
 function publicPending(g){
   const {_creatorKeyHash,...rest}=g||{};
   return rest;
-}
-async function readApproved(store){
-  const options = {type:"json", consistency:"strong"};
-  let data = await store.get(APPROVED_KEY, options);
-  if (data === null) {
-    // Until the next admin save, merge against the live legacy list without writing on a public GET.
-    const previous = await store.get("games.json", options);
-    data = addNovemberGames(Array.isArray(previous) ? previous : SEED);
-  }
-  return data.map(g=>({...g,creator:clean(g?.creator,50)||"CREATOR未設定",subject:SUBJECTS.has(g?.subject)?g.subject:"science"}));
 }
 async function readPending(store){
   const data=await store.get("pending.json",{type:"json",consistency:"strong"});

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /README_
+Disallow: /cloud-functions/
+Disallow: /games.js
+Sitemap: https://uchikoshi-learning-games.edgeone.dev/sitemap.xml

@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#060a12">
-<title>打越Tの中学学習ゲー</title>
+<title>中学学習ゲーム置き場</title>
+<meta name="description" content="中学生向けの学習ゲームを教科や単元で探せます。理科の太陽系観測や仕事の計算、数学の円周角など、授業の復習にも家庭学習にも使えるゲームを紹介。">
+<link rel="canonical" href="https://uchikoshi-learning-games.edgeone.dev/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="中学学習ゲーム置き場">
+<meta property="og:title" content="中学学習ゲーム置き場">
+<meta property="og:description" content="教科や単元から、次に遊ぶ学習ゲームを探そう。">
+<meta property="og:url" content="https://uchikoshi-learning-games.edgeone.dev/">
+<meta property="og:image" content="https://uchikoshi-learning-games.edgeone.dev/assets/arcade.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"中学学習ゲーム置き場","alternateName":"打越Tの中学学習ゲー","url":"https://uchikoshi-learning-games.edgeone.dev/"}</script>
 <style>
 :root{
   --bg:#060a12;--panel:#0d1422;--panel2:#101a2b;--text:#f4f7fb;--muted:#8390a4;
@@ -1317,423 +1328,6 @@ button,a{-webkit-tap-highlight-color:transparent}
 }
 
 
-/* ===== COMPACT HOME v5 ===== */
-.hero{
-  min-height:0!important;
-  padding:34px 42px 30px!important;
-  grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr)!important;
-  gap:28px!important;
-  align-items:center!important;
-}
-.hero-copy{max-width:760px!important}
-.hero .eyebrow{margin-bottom:10px!important}
-.hero h1{
-  margin:0!important;
-  font-size:clamp(44px,6vw,82px)!important;
-  line-height:.92!important;
-  letter-spacing:-.055em!important;
-}
-.hero h1 .small{
-  font-size:.54em!important;
-  margin-bottom:3px!important;
-}
-.hero-desc{
-  margin-top:22px!important;
-  font-size:12px!important;
-  line-height:1.6!important;
-}
-.hero-stats{
-  margin-top:22px!important;
-  gap:28px!important;
-}
-.hero-stats .stat strong{font-size:20px!important}
-.hero-stats .stat span{font-size:7px!important}
-.backend-status{margin-top:12px!important}
-.atom{
-  width:300px!important;height:300px!important;
-  right:-95px!important;top:-58px!important;
-  opacity:.04!important;
-}
-
-/* Today's Pick: flatter and denser */
-.todays-pick{
-  max-width:390px!important;
-  padding:13px 14px!important;
-  border-radius:16px!important;
-}
-.pick-main{
-  grid-template-columns:46px 1fr!important;
-  gap:10px!important;
-  margin-top:10px!important;
-}
-.pick-icon{
-  width:46px!important;height:46px!important;
-  border-radius:13px!important;
-  font-size:23px!important;
-}
-.pick-title{font-size:14px!important}
-.pick-desc{
-  margin-top:8px!important;
-  font-size:8.5px!important;
-  line-height:1.5!important;
-  -webkit-line-clamp:1!important;
-}
-.pick-foot{
-  margin-top:9px!important;
-  padding-top:8px!important;
-}
-.pick-play{
-  padding:8px 10px!important;
-  border-radius:9px!important;
-}
-.pick-reason{font-size:7.5px!important}
-
-/* Creator recruitment should not become a second hero */
-.creator-recruit{
-  margin:12px 0 0!important;
-  padding:14px 18px!important;
-  border-radius:17px!important;
-  grid-template-columns:1fr auto!important;
-  gap:14px!important;
-}
-.creator-recruit-badges{margin-bottom:6px!important}
-.creator-recruit-badge{
-  padding:4px 7px!important;
-  font-size:7px!important;
-}
-.creator-recruit h2{
-  font-size:17px!important;
-  line-height:1.25!important;
-}
-.creator-recruit p{
-  margin-top:4px!important;
-  font-size:9px!important;
-  line-height:1.5!important;
-}
-.creator-cta{
-  min-height:38px!important;
-  padding:0 12px!important;
-  border-radius:11px!important;
-  font-size:8px!important;
-}
-
-/* Pull the library upward */
-.library-head{margin-top:22px!important}
-.subjects{margin-top:14px!important}
-.grid{margin-top:14px!important}
-
-/* Desktop: aim to reveal the library within the first viewport */
-@media(min-width:901px){
-  .hero{max-height:430px!important}
-}
-
-/* Tablet/mobile: stacked, but still compact */
-@media(max-width:900px){
-  .hero{
-    padding:28px 24px 24px!important;
-    grid-template-columns:1fr!important;
-    gap:18px!important;
-  }
-  .todays-pick{
-    max-width:none!important;
-    width:100%!important;
-  }
-  .hero-desc{margin-top:16px!important}
-  .hero-stats{margin-top:16px!important}
-  .creator-recruit{
-    grid-template-columns:1fr!important;
-  }
-  .creator-recruit-actions{
-    justify-content:flex-start!important;
-  }
-}
-@media(max-width:560px){
-  .hero{
-    padding:22px 17px 20px!important;
-    border-radius:20px!important;
-  }
-  .hero h1{
-    font-size:clamp(40px,13vw,58px)!important;
-  }
-  .hero-desc{
-    margin-top:14px!important;
-    font-size:10px!important;
-  }
-  .hero-stats{
-    margin-top:14px!important;
-    gap:20px!important;
-  }
-  .todays-pick{
-    padding:12px!important;
-  }
-  .pick-desc{display:none!important}
-  .creator-recruit{
-    margin-top:10px!important;
-    padding:13px 14px!important;
-  }
-  .creator-recruit p br{display:none}
-}
-
-
-/* ===== MOBILE TITLE FIT FIX v6 ===== */
-@media(max-width:700px){
-  .hero{
-    max-height:none!important;
-    height:auto!important;
-    overflow:hidden!important;
-  }
-  .hero-copy{
-    min-width:0!important;
-    width:100%!important;
-    max-width:100%!important;
-  }
-  .hero h1{
-    width:100%!important;
-    max-width:100%!important;
-    overflow:visible!important;
-  }
-  .hero h1 .jp{
-    display:block!important;
-    font-size:clamp(30px,9vw,38px)!important;
-    line-height:.96!important;
-    letter-spacing:-.045em!important;
-    max-width:100%!important;
-  }
-  .hero h1 .main{
-    display:block!important;
-    /* 320px級の画面でも「中学学習ゲー」が1行で収まる */
-    font-size:clamp(42px,14vw,60px)!important;
-    line-height:.92!important;
-    letter-spacing:-.075em!important;
-    white-space:nowrap!important;
-    max-width:100%!important;
-  }
-  .hero p{
-    margin-top:18px!important;
-    font-size:11px!important;
-    line-height:1.7!important;
-  }
-  .hero-stats{
-    margin-top:16px!important;
-  }
-  .backend-status{
-    margin-top:10px!important;
-  }
-}
-@media(max-width:380px){
-  .hero h1 .jp{
-    font-size:29px!important;
-  }
-  .hero h1 .main{
-    font-size:43px!important;
-    letter-spacing:-.085em!important;
-  }
-}
-
-
-/* ===== HERO TEXT + DENSE GAME CARDS v7 ===== */
-
-/* Fix hero copy clipping at every viewport width */
-.hero{
-  height:auto!important;
-  max-height:none!important;
-  overflow:visible!important;
-}
-.hero-copy{
-  overflow:visible!important;
-}
-.hero-desc,
-.hero p{
-  height:auto!important;
-  max-height:none!important;
-  overflow:visible!important;
-  display:block!important;
-  -webkit-line-clamp:unset!important;
-  line-clamp:unset!important;
-}
-@media(max-width:700px){
-  .hero{
-    padding-bottom:24px!important;
-  }
-  .hero-desc,
-  .hero p{
-    margin-bottom:0!important;
-    padding-bottom:2px!important;
-  }
-}
-
-/* Denser library */
-.grid{
-  gap:12px!important;
-}
-@media(min-width:1280px){
-  .grid{
-    grid-template-columns:repeat(4,minmax(0,1fr))!important;
-  }
-}
-@media(min-width:900px) and (max-width:1279px){
-  .grid{
-    grid-template-columns:repeat(3,minmax(0,1fr))!important;
-  }
-}
-@media(min-width:620px) and (max-width:899px){
-  .grid{
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  }
-}
-
-/* Card body */
-.card{
-  padding:14px!important;
-  border-radius:16px!important;
-  min-height:0!important;
-}
-.card-top{
-  gap:9px!important;
-  margin-bottom:8px!important;
-}
-.card-icon{
-  width:42px!important;
-  height:42px!important;
-  min-width:42px!important;
-  border-radius:12px!important;
-  font-size:22px!important;
-}
-.card h3{
-  margin:0!important;
-  font-size:14px!important;
-  line-height:1.22!important;
-}
-.card .subject{
-  font-size:7px!important;
-  margin-top:3px!important;
-}
-.card .creator,
-.creator-link{
-  font-size:7.5px!important;
-}
-
-/* Description = two compact lines */
-.card .desc,
-.card-description{
-  margin-top:7px!important;
-  font-size:9px!important;
-  line-height:1.45!important;
-  min-height:2.9em!important;
-  max-height:2.9em!important;
-  display:-webkit-box!important;
-  -webkit-box-orient:vertical!important;
-  -webkit-line-clamp:2!important;
-  line-clamp:2!important;
-  overflow:hidden!important;
-}
-
-/* Stats / feedback compressed */
-.public-card-stats{
-  margin-top:8px!important;
-  padding-top:7px!important;
-}
-.public-stat{
-  font-size:7.5px!important;
-}
-.feedback-strip{
-  margin:7px 0 3px!important;
-  gap:4px!important;
-  min-height:23px!important;
-}
-.feedback-chip{
-  padding:4px 6px!important;
-  font-size:8px!important;
-}
-.feedback-chip b{
-  font-size:9px!important;
-}
-.feedback-open{
-  font-size:7.5px!important;
-}
-.feedback-teaser{
-  margin:5px 0 8px!important;
-  padding:8px 9px!important;
-  border-radius:10px!important;
-}
-.feedback-teaser-head{
-  margin-bottom:4px!important;
-  font-size:7px!important;
-}
-.feedback-teaser-text{
-  font-size:9px!important;
-  line-height:1.4!important;
-  min-height:2.8em!important;
-  max-height:2.8em!important;
-  -webkit-line-clamp:2!important;
-}
-.feedback-teaser-reply{
-  margin-top:5px!important;
-  padding-top:5px!important;
-  font-size:7.5px!important;
-}
-
-/* Bottom controls */
-.card-bottom{
-  margin-top:8px!important;
-  padding-top:8px!important;
-  gap:5px!important;
-}
-.play{
-  padding:8px 9px!important;
-  border-radius:9px!important;
-  font-size:8px!important;
-}
-.share-btn{
-  padding:8px 9px!important;
-  border-radius:9px!important;
-  font-size:7.5px!important;
-}
-.manage-btn,
-.card .manage{
-  padding:7px 8px!important;
-  font-size:7px!important;
-}
-
-/* NEW / badges smaller */
-.new-badge,
-.badge-new{
-  padding:4px 6px!important;
-  font-size:6.5px!important;
-}
-
-/* Mobile remains readable but still denser */
-@media(max-width:619px){
-  .grid{
-    grid-template-columns:1fr!important;
-    gap:10px!important;
-  }
-  .card{
-    padding:12px!important;
-  }
-  .card-icon{
-    width:40px!important;
-    height:40px!important;
-    min-width:40px!important;
-  }
-  .card .desc,
-  .card-description{
-    min-height:0!important;
-  }
-}
-
-/* MORE button less bulky */
-.more-games-wrap{
-  margin:20px 0 6px!important;
-}
-.more-games-btn{
-  min-width:min(300px,82vw)!important;
-  padding:11px 16px!important;
-  border-radius:13px!important;
-  font-size:9px!important;
-}
-
-
 /* ===== TOPBAR CLICK / DECORATION HITBOX FIX v9 ===== */
 .hero-grid,
 .hero-glow,
@@ -1756,60 +1350,34 @@ button,a{-webkit-tap-highlight-color:transparent}
 }
 
 </style>
+<link rel="stylesheet" href="./assets/catalog.css">
 </head>
 <body>
 <main class="shell">
   <header class="topbar">
-    <a class="brand" href="./">
-      <span class="brand-mark">U</span>
-      <span class="brand-copy"><strong>UCHIKOSHI LEARNING</strong><small>JUNIOR HIGH GAME ARCHIVE</small></span>
+    <a class="brand" href="./" aria-label="中学学習ゲーム置き場 トップ">
+      <span class="arcade-mark" aria-hidden="true"><i></i></span>
+      <span class="brand-copy"><strong>UCHIKOSHI</strong><small>LEARNING ARCADE</small></span>
     </a>
     <div class="top-actions">
-      <button id="addOpen" class="add-btn" type="button"><span class="plus">＋</span><span>GAMEを投稿</span></button>
-      <button id="adminOpen" class="admin-btn" type="button">ADMIN ⚙</button>
+      <a class="directory-link" href="#catalog">ゲーム一覧</a>
+      <button id="addOpen" class="add-btn" type="button">＋ ゲームを投稿</button>
+      <button id="adminOpen" class="admin-btn" type="button">管理</button>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-grid" aria-hidden="true"></div><div class="hero-glow" aria-hidden="true"></div>
-    <div class="hero-copy">
-      <div class="kicker">UCHIKOSHI LEARNING ARCADE</div>
-      <h1><span class="jp">打越Tの</span><span class="main">中学学習ゲー</span></h1>
-      <p>中学9教科の学びが、ここに集まる。<br>遊ぶ。つくる。教科をこえて増えていく。</p>
-      <div class="hero-stats public-stats">
-        <div><b id="countTop">4</b><span>GAMES</span></div>
-        <div><b id="publicVisits">—</b><span>VISITS</span></div>
-        <div><b id="publicPlays">—</b><span>PLAYS</span></div>
-      </div>
-      <div id="backendStatus" class="status-pill"><i></i><span>接続確認中…</span></div>
-    </div>
-
-    <aside id="todaysPick" class="todays-pick" aria-label="Today's Pick">
-      <div class="pick-top">
-        <div class="pick-label">TODAY'S PICK</div>
-        <div id="pickDate" class="pick-date"></div>
-      </div>
-      <div id="pickContent"><div class="pick-empty">おすすめゲームを選んでいます…</div></div>
-    </aside>
-
-    <div class="atom" aria-hidden="true"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="atom-core">⚛</div></div>
-  </section>
-
-  <section class="creator-recruit" id="creatorRecruit">
-    <div class="creator-recruit-copy">
-      <div class="creator-recruit-badges">
-        <span class="creator-recruit-badge">GAME CREATOR 募集</span>
-        <span class="creator-recruit-badge review">✓ 掲載審査あり</span>
-      </div>
-      <h2>あなたの「学べるゲーム」も、この本拠地へ。</h2>
-      <p>先生でも、生徒でも、はじめてでもOK。<strong>AIを使えばゲーム制作は始められます。</strong><br>
-      ただし、掲載されるのは「ちゃんと遊べて、ちゃんと学べる」作品。投稿後、内容を確認してから公開します。</p>
-    </div>
-    <div class="creator-recruit-actions">
-      <button id="creatorPostOpen" class="creator-cta primary" type="button">＋ GAMEを投稿する</button>
-      <button id="aiGuideOpen" class="creator-cta" type="button">🤖 AIで作る方法</button>
+  <section class="arcade-hero" aria-labelledby="siteTitle">
+    <div class="arcade-art" aria-hidden="true"></div>
+    <div class="arcade-intro">
+      <h1 id="siteTitle">中学学習<span>ゲーム置き場</span></h1>
+      <p>授業の復習も、家での腕試しも。<br>中学9教科のゲームを教科・単元から探せます。</p>
+      <a href="#catalog" class="browse-link">ゲームを探す <span aria-hidden="true">↓</span></a>
     </div>
   </section>
+  <aside id="todaysPick" class="daily-pick" aria-label="今日のおすすめ">
+    <div class="daily-label"><span aria-hidden="true">✦</span> 今日のおすすめ</div>
+    <div id="pickContent">おすすめを読み込み中…</div>
+  </aside>
 
   <section id="adminPanel" class="admin-panel hidden">
     <div class="admin-left"><div class="admin-dot"></div><div><strong>ADMIN MODE</strong><span>編集・削除・並べ替えができます。</span></div></div>
@@ -1823,50 +1391,58 @@ button,a{-webkit-tap-highlight-color:transparent}
   </section>
 
   
-  <nav class="subject-nav" aria-label="教科">
-    <button class="subject-tab active" data-subject="latest" type="button"><span>✦</span><b>LATEST</b></button>
-    <button class="subject-tab trending-tab" data-subject="trending" type="button"><span>↗</span><b>TRENDING</b></button>
-    <button class="subject-tab creators-tab" data-subject="creators" type="button"><span>◉</span><b>CREATORS</b></button>
-    <button class="subject-tab" data-subject="japanese" type="button"><span>📖</span><b>国語</b></button>
-    <button class="subject-tab" data-subject="social" type="button"><span>🗺️</span><b>社会</b></button>
-    <button class="subject-tab" data-subject="math" type="button"><span>📐</span><b>数学</b></button>
-    <button class="subject-tab" data-subject="science" type="button"><span>⚛️</span><b>理科</b></button>
-    <button class="subject-tab" data-subject="music" type="button"><span>🎵</span><b>音楽</b></button>
-    <button class="subject-tab" data-subject="art" type="button"><span>🎨</span><b>美術</b></button>
-    <button class="subject-tab" data-subject="pe" type="button"><span>🏃</span><b>保健体育</b></button>
-    <button class="subject-tab" data-subject="tech_home" type="button"><span>🛠️</span><b>技術・家庭</b></button>
-    <button class="subject-tab" data-subject="english" type="button"><span>🔤</span><b>英語</b></button>
-  </nav>
-
-  
+  <section id="catalog" class="catalog" aria-labelledby="catalogHeading">
+    <div class="finder-top">
+      <h2 id="catalogHeading">ゲームを探す</h2>
+      <label class="finder-search"><i aria-hidden="true"></i><input id="searchInput" type="search"
+        aria-label="ゲーム名・単元・作者名で検索" placeholder="ゲーム名・単元・作者名で検索"></label>
+    </div>
+    <nav class="subject-nav" aria-label="教科で絞り込む">
+      <button class="subject-tab active" data-subject="latest" type="button" aria-pressed="true">すべて</button>
+      <button class="subject-tab" data-subject="japanese" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#ff8fa3"></i>国語</button>
+      <button class="subject-tab" data-subject="social" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#ffbd73"></i>社会</button>
+      <button class="subject-tab" data-subject="math" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#77a8ff"></i>数学</button>
+      <button class="subject-tab" data-subject="science" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#6ee7ff"></i>理科</button>
+      <button class="subject-tab" data-subject="music" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#c49aff"></i>音楽</button>
+      <button class="subject-tab" data-subject="art" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#ff8bd8"></i>美術</button>
+      <button class="subject-tab" data-subject="pe" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#75efbd"></i>保健体育</button>
+      <button class="subject-tab" data-subject="tech_home" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#ffd36e"></i>技術・家庭</button>
+      <button class="subject-tab" data-subject="english" type="button" aria-pressed="false"><i aria-hidden="true" style="--dot:#9aa7ff"></i>英語</button>
+    </nav>
+    <header class="library-head">
+      <div class="result-heading"><h3 id="libraryTitle">すべてのゲーム</h3><span id="resultCount" role="status" aria-live="polite"></span></div>
+      <div class="result-tools">
+        <label id="sortWrap"><select id="sortOrder" aria-label="ゲームの並び順"><option value="latest">新着順</option><option value="trending">人気順</option></select></label>
+        <button class="subject-tab creator-switch" data-subject="creators" type="button" aria-pressed="false">作者から探す</button>
+      </div>
+    </header>
+    <div id="creatorFilter"></div>
+    <div id="grid" class="grid"><p class="loading">ゲームを読み込み中…</p></div>
+    <noscript><p><a class="guide-link" href="/guide">ゲームの教科別目録を開く</a></p></noscript>
+    <div id="moreGamesWrap" class="more-games-wrap hidden"><button id="moreGamesBtn" class="more-games-btn" type="button">もっと見る<small id="moreGamesMeta"></small></button></div>
+    <div id="empty" class="empty hidden"><p>条件に合うゲームが見つかりませんでした。</p><button type="button" id="resetFilters">すべてのゲームを見る</button></div>
+  </section>
   <section id="hotPanel" class="hot-panel">
     <div class="hot-copy">
-      <div class="section-label">PUBLIC RANKING / LIVE</div>
-      <h3>HOT NOW</h3>
-      <p>いま、よく遊ばれているゲーム。</p>
+      <h3>人気のゲーム</h3>
+      <p>プレイ回数 上位3作品</p>
     </div>
     <div id="hotList" class="hot-list"></div>
   </section>
 
-  <section class="library-head">
-    <div>
-      <div id="libraryLabel" class="section-label">LATEST / NEW GAMES</div>
-      <h2 id="libraryTitle">NEW ARRIVALS</h2>
-      <div class="library-note">最新ゲームから、9教科それぞれの学習ゲームへ。</div>
+  <section class="creator-recruit" id="creatorRecruit">
+    <div class="creator-recruit-copy"><h2>作った学習ゲームを投稿する</h2><p>先生も生徒も応募できます。作品の内容を確認してから掲載します。</p></div>
+    <div class="creator-recruit-actions">
+      <button id="creatorPostOpen" class="creator-cta primary" type="button">＋ ゲームを投稿</button>
+      <button id="aiGuideOpen" class="creator-cta" type="button">AIで作る方法</button>
     </div>
-    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="SEARCH GAME"></label>
   </section>
-
-  <section id="grid" class="grid"></section>
-  <div id="moreGamesWrap" class="more-games-wrap hidden"><button id="moreGamesBtn" class="more-games-btn" type="button">MORE GAMES +18<small id="moreGamesMeta"></small></button></div>
-  <div id="empty" class="empty hidden"><b>NO GAME FOUND</b>条件に合うゲームがありません。</div>
-
   <footer class="footer">
-    <div><strong>UCHIKOSHI T'S JUNIOR HIGH GAMES</strong><small>© SCIENCE JUNIOR HIGH GAME ARCHIVE</small></div>
-    <div id="footerMsg" class="footer-msg">GAME CREATOR募集中。投稿は無料・掲載審査あり。AIでの制作も歓迎です。</div>
+    <div><strong>中学学習ゲーム置き場</strong><a class="guide-link" href="/guide">教科別のゲーム目録</a></div>
+    <div class="archive-stats"><span>掲載 <b id="countTop">—</b> 本</span><span>訪問 <b id="publicVisits">—</b></span><span>プレイ <b id="publicPlays">—</b></span></div>
+    <div class="service-info"><div id="backendStatus" class="status-pill"><i></i><span>接続確認中…</span></div><div id="footerMsg" class="footer-msg"></div></div>
   </footer>
 </main>
-<div class="mobile-post-bar"><button id="mobilePostOpen" type="button">＋ 自分の学習ゲームを投稿する</button></div>
 
 <!-- ADD / EDIT -->
 <div id="gameModal" class="modal hidden">
@@ -2028,7 +1604,7 @@ button,a{-webkit-tap-highlight-color:transparent}
       <button id="shareLine" class="share-option" type="button">LINEで共有</button>
       <button id="shareCopy" class="share-option" type="button">🔗 URLコピー</button>
     </div>
-    <div class="share-note">※ SNSには「打越Tの中学学習ゲー」のリンクを共有します。ゲームの作者・タイトルも共有文に入ります。</div>
+    <div class="share-note">※ SNSには「中学学習ゲーム置き場」のリンクを共有します。ゲームの作者・タイトルも共有文に入ります。</div>
   </div>
 </div>
 
@@ -2256,9 +1832,10 @@ function creatorSummary(){
 }
 function openCreator(name){
   selectedCreator=name;
+  $("sortOrder").value="trending";
+  $("searchInput").value="";
   activeSubject="creator";
   visibleGameLimit=18;
-  document.querySelectorAll(".subject-tab").forEach(b=>b.classList.remove("active"));
   render();
   document.querySelector(".library-head")?.scrollIntoView({behavior:"smooth",block:"start"});
 }
@@ -2375,7 +1952,7 @@ function feedbackSummaryHTML(gameId){
     <span class="feedback-chip">👍 <b>${Number(s.fun||0)}</b></span>
     <span class="feedback-chip">📚 <b>${Number(s.learn||0)}</b></span>
     <span class="feedback-chip">💬 <b>${Number(s.comments||0)}</b></span>
-    <button class="feedback-open" type="button" data-feedback-game="${esc(gameId)}">COMMENTS ${Number(s.comments||0)} →</button>
+    <button class="feedback-open" type="button" data-feedback-game="${esc(gameId)}">感想を見る →</button>
   </div>${teaserHtml}`;
 }
 async function openFeedback(gameId){
@@ -2539,35 +2116,39 @@ function todaysPickGame(){
 function renderTodaysPick(){
   const host=$("pickContent");
   if(!host)return;
-  const {label}=jstDateParts();
-  $("pickDate").textContent=label;
   const row=todaysPickGame();
-  if(!row){
-    host.innerHTML=`<div class="pick-empty">今日は紹介できるゲームがまだありません。</div>`;
-    return;
-  }
-  const g=row.g;
-  const meta=SUBJECTS[g.subject||"science"]||SUBJECTS.science;
-  const plays=Number(row.plays||0);
-  host.innerHTML=`
-    <div class="pick-main">
-      <div class="pick-icon">${esc(g.icon||"🎮")}</div>
-      <div>
-        <div class="pick-subject">${esc(meta.name||"GAME")} / DISCOVERY</div>
-        <div class="pick-title">${esc(g.title)}</div>
-        <div class="pick-creator">BY ${esc(creatorName(g))}</div>
-      </div>
-    </div>
-    <div class="pick-desc">${esc(g.description||g.learningGoal||"まだ知られていないゲームを日替わりで紹介しています。")}</div>
-    <div class="pick-foot">
-      <div class="pick-reason"><b>${plays.toLocaleString()} PLAY</b><br>埋もれている作品を優先</div>
-      <a class="pick-play" data-game-id="${esc(g.id)}" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">PLAY →</a>
-    </div>`;
+  $("todaysPick").hidden=!row;
+  if(!row)return;
+  const {g}=row;
+  host.innerHTML=`<a class="daily-game" data-game-id="${esc(g.id)}" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">
+    <span class="daily-name">${esc(g.title)}</span><span class="daily-go">遊ぶ ↗</span></a>`;
 }
 
+function searchText(value){
+  return String(value||"").normalize("NFKC").toLocaleLowerCase("ja");
+}
+function matchesGame(game,words){
+  const grade=gradeLabel(game.grade);
+  const subject=SUBJECTS[game.subject||"science"]?.name;
+  const text=searchText([game.title,game.description,game.unit,game.learningGoal,creatorName(game),subject,grade].join(" "));
+  return words.every(word=>text.includes(word));
+}
+function gradeLabel(grade){
+  if(["1","2","3"].includes(String(grade)))return `中${grade}・中学${grade}年`;
+  if(grade==="all")return "全学年";
+  if(grade==="other")return "複数学年・その他";
+  return "";
+}
 function render(){
   renderTodaysPick();
-  const q=$("searchInput").value.trim().toLowerCase();
+  const words=searchText($("searchInput").value).trim().split(/\s+/).filter(Boolean);
+  document.querySelectorAll(".subject-tab").forEach(btn=>{
+    const selected=btn.dataset.subject===activeSubject || (activeSubject==="creator" && btn.dataset.subject==="creators");
+    btn.classList.toggle("active",selected);
+    btn.setAttribute("aria-pressed",String(selected));
+  });
+  $("sortWrap").hidden=activeSubject==="creators";
+  $("creatorFilter").replaceChildren();
   const playsMap=publicAnalytics?.gamePlays||{};
   const grid=$("grid");
 
@@ -2576,13 +2157,9 @@ function render(){
   $("publicPlays").textContent=Number(publicAnalytics?.totalPlays||0).toLocaleString();
 
   if(activeSubject==="creators"){
-    const creators=creatorSummary().filter(c=>
-      `${c.name} ${c.games.map(g=>`${g.title||""} ${g.description||""}`).join(" ")}`.toLowerCase().includes(q)
-    );
-
-    $("libraryLabel").textContent="CREATOR RANKING / TOTAL PLAYS";
-    $("libraryTitle").textContent="TOP CREATORS";
-    document.querySelector(".library-note").innerHTML="PLAY数の多い順に、作者をランキング表示。気になる投稿者の作品をまとめて遊べる。";
+    const creators=creatorSummary().filter(c=>c.games.some(g=>matchesGame(g,words)));
+    $("libraryTitle").textContent="作者ランキング";
+    $("resultCount").textContent=`${creators.length}人`;
     grid.classList.add("creator-grid");
 
     grid.innerHTML=creators.map((c,i)=>{
@@ -2612,7 +2189,7 @@ function render(){
           <div class="creator-stat"><b>${c.plays.toLocaleString()}</b><span>TOTAL PLAYS</span></div>
         </div>
         <div class="creator-popular">MOST PLAYED WORK<br><strong>${popular?`${esc(popular.icon||"🎮")} ${esc(popular.title)}`:"—"}</strong>${popular?` / ${topPlays.toLocaleString()} PLAY`:""}</div>
-        <button class="creator-open" type="button" data-open-creator="${esc(c.name)}">VIEW ${c.games.length} GAMES →</button>
+        <button class="creator-open" type="button" data-open-creator="${esc(c.name)}">${c.games.length}本の作品を見る →</button>
       </article>`;
     }).join("");
 
@@ -2624,40 +2201,20 @@ function render(){
 
   let base=[...games];
 
-  if(activeSubject==="latest"){
-    base.sort((a,b)=>(Number(b.approvedAt||b.submittedAt||0)-Number(a.approvedAt||a.submittedAt||0)));
-  }else if(activeSubject==="trending"){
-    base.sort((a,b)=>{
-      const bp=Number(playsMap[b.id]||0);
-      const ap=Number(playsMap[a.id]||0);
-      if(bp!==ap)return bp-ap;
-      return Number(b.approvedAt||b.submittedAt||0)-Number(a.approvedAt||a.submittedAt||0);
-    });
-  }else if(activeSubject==="creator"){
+  if(activeSubject==="creator"){
     base=base.filter(g=>creatorKey(creatorName(g))===creatorKey(selectedCreator));
-    base.sort((a,b)=>Number(playsMap[b.id]||0)-Number(playsMap[a.id]||0));
-  }else{
+    $("creatorFilter").innerHTML='<button class="creator-back" type="button" id="creatorBack">← 作者ランキングへ</button>';
+  }else if(activeSubject!=="latest"){
     base=base.filter(g=>(g.subject||"science")===activeSubject);
   }
-
-  const list=base.filter(g=>`${g.title||""} ${g.description||""} ${creatorName(g)} ${SUBJECTS[g.subject||"science"]?.name||""}`.toLowerCase().includes(q));
-
-  let subjectMeta;
-  if(activeSubject==="latest"){
-    subjectMeta={label:"LATEST / NEW GAMES",title:"NEW ARRIVALS"};
-    document.querySelector(".library-note").textContent="最新ゲームから、9教科それぞれの学習ゲームへ。";
-  }else if(activeSubject==="trending"){
-    subjectMeta={label:"TRENDING / PLAY RANKING",title:"POPULAR GAMES"};
-    document.querySelector(".library-note").textContent="みんなによく遊ばれているゲームから探す。";
-  }else if(activeSubject==="creator"){
-    subjectMeta={label:"CREATOR / GAME ARCHIVE",title:selectedCreator||"CREATOR"};
-    document.querySelector(".library-note").innerHTML=`<div class="creator-filter-bar"><span class="creator-filter-name">BY ${esc(selectedCreator||"")}</span><button class="creator-back" type="button" id="creatorBack">← ALL CREATORS</button></div>`;
-  }else{
-    subjectMeta={label:`SUBJECT / ${SUBJECTS[activeSubject]?.code||"GAME"}`,title:SUBJECTS[activeSubject]?.name||"GAME SELECT"};
-    document.querySelector(".library-note").textContent="教科からゲームを選んで遊ぼう。";
-  }
-  $("libraryLabel").textContent=subjectMeta.label;
-  $("libraryTitle").textContent=subjectMeta.title;
+  const byDate=(a,b)=>Number(b.approvedAt||b.submittedAt||0)-Number(a.approvedAt||a.submittedAt||0);
+  base.sort($("sortOrder").value==="trending"
+    ? (a,b)=>Number(playsMap[b.id]||0)-Number(playsMap[a.id]||0)||byDate(a,b)
+    : byDate);
+  const list=base.filter(g=>matchesGame(g,words));
+  $("libraryTitle").textContent=activeSubject==="creator" ? selectedCreator+"のゲーム"
+    : activeSubject==="latest" ? "すべてのゲーム" : SUBJECTS[activeSubject].name+"のゲーム";
+  $("resultCount").textContent=`${list.length}本`;
   grid.classList.remove("creator-grid");
 
   const rankOrder=[...games]
@@ -2667,20 +2224,20 @@ function render(){
   const visibleList=list.slice(0,visibleGameLimit);
   const remaining=Math.max(0,list.length-visibleList.length);
   $("moreGamesWrap").classList.toggle("hidden",remaining===0);
-  $("moreGamesBtn").firstChild.textContent=remaining>0?`MORE GAMES +${Math.min(18,remaining)}`:"MORE GAMES";
-  $("moreGamesMeta").textContent=remaining>0?`${visibleList.length} / ${list.length} GAMES DISPLAYED`:"";
+  $("moreGamesBtn").firstChild.textContent=remaining>0?`あと${Math.min(18,remaining)}本見る`:"もっと見る";
+  $("moreGamesMeta").textContent=remaining>0?`${list.length}本中 ${visibleList.length}本を表示`:"";
 
   grid.innerHTML=visibleList.map((g)=>{
     const i=games.findIndex(x=>x.id===g.id);
     const subject=g.subject||"science";
     const meta=SUBJECTS[subject]||SUBJECTS.science;
     const accent=meta.accent;
-    const has=!!g.url;
+    const has=validUrl(g.url);
     const plays=Number(playsMap[g.id]||0);
     const trendRank=rankOrder.indexOf(g.id)+1;
     const creator=creatorName(g);
     const medal=plays>0 && trendRank<=3
-      ? `<span class="trend-medal">#${trendRank} TRENDING</span>`
+      ? `<span class="trend-medal">#${trendRank} 人気</span>`
       : "";
 
     const manage=admin?`<div class="manage">
@@ -2690,27 +2247,21 @@ function render(){
       <button class="del" data-act="delete" data-id="${esc(g.id)}">×</button>
     </div>`:"";
 
-    return `<article class="card" style="--accent:${accent}">
-      <div class="card-grid"></div><div class="card-inner">
-        <div class="card-top"><span class="game-no">GAME / ${String(i+1).padStart(2,"0")}</span>
-          <div class="badges">
-            ${g.isNew?'<span class="badge new">NEW</span>':""}
-            <span class="badge subject-badge">${esc(meta.name)}</span>
-          </div>
+    const grade=gradeLabel(g.grade).split("・")[0];
+    return `<article class="card" data-id="${esc(g.id)}" style="--accent:${accent}">
+      <div class="card-grid" aria-hidden="true"></div><div class="card-inner">
+        <div class="card-top"><div class="subject-line"><i></i>${esc(meta.name)}${grade?`<span>／ ${esc(grade)}</span>`:""}</div>
+          ${g.isNew?'<span class="new-flag">NEW</span>':""}
         </div>
-        <div class="game-visual"><div class="icon">${esc(g.icon||"🎮")}</div>
-          <div class="title-wrap"><small>${esc(meta.code)}</small><h3>${esc(g.title)}</h3></div>
+        <div class="game-visual"><div class="icon" aria-hidden="true">${esc(g.icon||"🎮")}</div>
+          <div class="title-wrap"><h3>${backend && has?`<a href="/guide?game=${encodeURIComponent(g.id)}">${esc(g.title)}</a>`:esc(g.title)}</h3></div>
         </div>
-        <div class="creator-by"><span class="by-label">BY</span><button class="creator-link" type="button" data-creator="${esc(creator)}">${esc(creator)}</button></div>
-        <p>${esc(g.description||"説明はまだありません。")}</p>
-        <div class="public-card-stats">
-          <span class="public-stat">▶ <strong>${plays.toLocaleString()}</strong> PLAY</span>
-          ${medal}
-        </div>
+        <p>${esc(g.description||g.learningGoal||"")}</p>
+        <div class="creator-by"><button class="creator-link" type="button" data-creator="${esc(creator)}">${esc(creator)}</button><span aria-label="プレイ回数">▶ ${plays.toLocaleString()}</span>${medal}</div>
         ${feedbackSummaryHTML(g.id)}
         <div class="card-bottom">
-          ${has?`<a class="play" data-game-id="${esc(g.id)}" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">PLAY GAME <span>→</span></a>`:`<span class="play" style="opacity:.35">URL NOT SET <span>—</span></span>`}
-          <button class="share-btn" type="button" data-share-game="${esc(g.id)}">↗ SHARE</button>
+          ${has?`<a class="play" data-game-id="${esc(g.id)}" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">遊ぶ <b aria-hidden="true">→</b></a>`:'<span class="unavailable">公開準備中</span>'}
+          <button class="share-btn" type="button" data-share-game="${esc(g.id)}" aria-label="${esc(g.title)}をシェア">シェア</button>
           ${manage}
         </div>
       </div></article>`;
@@ -2724,9 +2275,6 @@ function render(){
     selectedCreator="";
     activeSubject="creators";
     visibleGameLimit=18;
-    const tab=document.querySelector('.subject-tab[data-subject="creators"]');
-    document.querySelectorAll(".subject-tab").forEach(b=>b.classList.remove("active"));
-    tab?.classList.add("active");
     render();
   };
 }
@@ -2743,7 +2291,7 @@ function shareLinkFor(gameId){
   return u.toString();
 }
 function shareTextFor(g){
-  return `「${g.title}」で遊んでみよう！\nBY ${creatorName(g)}｜打越Tの中学学習ゲー`;
+  return `「${g.title}」で遊んでみよう！\nBY ${creatorName(g)}｜中学学習ゲーム置き場`;
 }
 function openShare(gameId){
   const g=games.find(x=>x.id===gameId);if(!g)return;
@@ -2762,7 +2310,13 @@ async function copyText(value){
 }
 function focusSharedGame(){
   const id=new URLSearchParams(location.search).get("game");
-  if(!id)return;
+  if(!id || !games.some(g=>g.id===id))return;
+  const sorted=[...games].sort((a,b)=>Number(b.approvedAt||b.submittedAt||0)-Number(a.approvedAt||a.submittedAt||0));
+  const index=sorted.findIndex(g=>g.id===id);
+  if(activeSubject==="latest" && !$("searchInput").value && index>=visibleGameLimit){
+    visibleGameLimit=Math.ceil((index+1)/18)*18;
+    render();
+  }
   setTimeout(()=>{
     const card=document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);
     if(card){
@@ -3131,7 +2685,7 @@ function renderHot(){
   const playsMap=publicAnalytics?.gamePlays||{};
   const top=[...games]
     .map(g=>({g,count:Number(playsMap[g.id]||0)}))
-    .filter(x=>x.count>0)
+    .filter(x=>x.count>0 && validUrl(x.g.url))
     .sort((a,b)=>b.count-a.count)
     .slice(0,3);
 
@@ -3146,14 +2700,14 @@ function renderHot(){
   panel.style.display="grid";
   list.innerHTML=top.map((x,i)=>{
     const meta=SUBJECTS[x.g.subject||"science"]||SUBJECTS.science;
-    return `<div class="hot-item">
+    return `<a class="hot-item" data-game-id="${esc(x.g.id)}" href="${esc(x.g.url)}" target="_blank" rel="noopener noreferrer">
       <div class="hot-rank">#${i+1}</div>
       <div class="hot-main">
         <strong>${esc(x.g.icon||"🎮")} ${esc(x.g.title)}</strong>
         <span>${esc(meta.name)} · BY ${esc(creatorName(x.g))}</span>
       </div>
       <div class="hot-plays">${x.count.toLocaleString()} ▶</div>
-    </div>`;
+    </a>`;
   }).join("");
 }
 
@@ -3162,8 +2716,6 @@ document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if
 document.querySelectorAll("[data-emoji]").forEach(b=>b.onclick=()=>{$("iconInput").value=b.dataset.emoji});
 document.querySelectorAll(".subject-tab").forEach(btn=>{
   btn.addEventListener("click",()=>{
-    document.querySelectorAll(".subject-tab").forEach(b=>b.classList.remove("active"));
-    btn.classList.add("active");
     activeSubject=btn.dataset.subject;
     selectedCreator="";
     visibleGameLimit=18;
@@ -3171,13 +2723,35 @@ document.querySelectorAll(".subject-tab").forEach(btn=>{
   });
 });
 $("searchInput").oninput=()=>{visibleGameLimit=18;render()};
-$("moreGamesBtn").onclick=()=>{visibleGameLimit+=18;render();setTimeout(()=>$("moreGamesBtn")?.scrollIntoView({behavior:"smooth",block:"nearest"}),20)};
+$("moreGamesBtn").onclick=()=>{
+  const firstNew=visibleGameLimit;
+  visibleGameLimit+=18;
+  render();
+  const card=$("grid").children[firstNew];
+  if(card){
+    card.tabIndex=-1;
+    card.focus({preventScroll:true});
+    card.scrollIntoView({block:"start"});
+  }
+};
 $("addOpen").onclick=()=>{
   if(!backend && !LOCAL_PREVIEW){toast("SHARED SAVE OFFLINE");return;}
   fillForm(null,"public");openM("gameModal");
 };
 $("creatorPostOpen").onclick=()=>$("addOpen").click();
-$("mobilePostOpen").onclick=()=>$("addOpen").click();
+function trackLinkedGame(e){
+  const link=e.target.closest("a[data-game-id]");
+  if(link)trackPlay(link.dataset.gameId);
+}
+$("todaysPick").addEventListener("click",trackLinkedGame);
+$("hotList").addEventListener("click",trackLinkedGame);
+$("sortOrder").onchange=()=>{visibleGameLimit=18;render()};
+$("resetFilters").onclick=()=>{
+  $("searchInput").value="";
+  $("sortOrder").value="latest";
+  document.querySelector('[data-subject="latest"]').click();
+  $("searchInput").focus();
+};
 $("aiGuideOpen").onclick=()=>openM("aiGuideModal");
 $("guideToPost").onclick=()=>{closeM("aiGuideModal");$("addOpen").click()};
 
