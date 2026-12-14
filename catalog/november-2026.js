@@ -57,13 +57,6 @@ const games = [
     description: "食塩と砂糖、水を受けたときにどんな違いが出る？　物質名を入力すると、その性質を技にしたキャラが誕生。気になる2体を自由対戦で比べてみよう。"
   },
   {
-    id: "science-test3-review", title: "理科リトライ｜第3回定期テスト", icon: "📝", subject: "science", grade: "3",
-    aliases: ["理科リトライ 第3回定期テスト"],
-    unit: "酸・アルカリと中和、力と運動", learningGoal: "図や模範解答で考え方を確かめ、類題で解き直す。",
-    craftPoint: "元の問題を解き直した後、同じ考え方を使う類題に進める。",
-    description: "中和、浮力、記録タイマーなど、つまずいた問題を選んで解き直そう。図と模範解答で考え方を確かめたら、48問の類題で腕試し。"
-  },
-  {
     id: "science-test-four-choice", title: "理科 四択トレーニング", icon: "🍀", subject: "science", grade: "all",
     aliases: ["理科四択トレーニング"],
     unit: "中学理科の総復習", learningGoal: "学年や単元を選び、四択問題で理解を確かめる。",

@@ -13,6 +13,13 @@ const SEED = [
   {id:"force-lab",title:"力の矢印ゲーム",icon:"🏹",subject:"science",creator:"打越T",description:"作用点・向き・大きさを見抜いて、力を矢印で表そう。",url:"",isNew:false,approvedAt:4}
 ];
 
+export function isPrivateTest(g){
+  const title=String(g?.title??"").normalize("NFKC").replace(/\s+/gu,"");
+  const id=String(g?.id??"").toLowerCase();
+  const url=String(g?.url??"").toLowerCase();
+  return id==="science-test3-review" || title.includes("理科リトライ") || /(?:^|[/:.])science-test3-review(?:[./:?#]|$)/.test(url);
+}
+
 export async function readApproved(store){
   const options = {type:"json", consistency:"strong"};
   let data = await store.get(APPROVED_KEY, options);
@@ -21,5 +28,5 @@ export async function readApproved(store){
     const previous = await store.get("games.json", options);
     data = addNovemberGames(Array.isArray(previous) ? previous : SEED);
   }
-  return data.map(g=>({...g,creator:String(g?.creator??"").trim().slice(0,50)||"CREATOR未設定",subject:Object.hasOwn(subjectNames,g?.subject)?g.subject:"science"}));
+  return data.filter(g=>!isPrivateTest(g)).map(g=>({...g,creator:String(g?.creator??"").trim().slice(0,50)||"CREATOR未設定",subject:Object.hasOwn(subjectNames,g?.subject)?g.subject:"science"}));
 }
