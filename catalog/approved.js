@@ -1,6 +1,7 @@
 import { addNovemberGames } from "./november-2026.js";
+import { renewScienceTyping } from "./science-type-rush.js";
 
-export const APPROVED_KEY = "games-2026-11.json";
+export const APPROVED_KEY = "games-2026-12-25.json";
 export const subjectNames = Object.freeze({
   japanese:"国語", social:"社会", math:"数学", science:"理科", music:"音楽",
   art:"美術", pe:"保健体育", tech_home:"技術・家庭", english:"英語"
@@ -24,9 +25,13 @@ export async function readApproved(store){
   const options = {type:"json", consistency:"strong"};
   let data = await store.get(APPROVED_KEY, options);
   if (data === null) {
-    // Until the next admin save, merge against the live legacy list without writing on a public GET.
-    const previous = await store.get("games.json", options);
-    data = addNovemberGames(Array.isArray(previous) ? previous : SEED);
+    let previous = await store.get("games-2026-11.json", options);
+    if (previous === null) {
+      const legacy = await store.get("games.json", options);
+      previous = addNovemberGames(Array.isArray(legacy) ? legacy : SEED);
+    }
+    // Apply the release once. Later admin edits and removals use the new key.
+    data = renewScienceTyping(previous);
   }
   return data.filter(g=>!isPrivateTest(g)).map(g=>({...g,creator:String(g?.creator??"").trim().slice(0,50)||"CREATOR未設定",subject:Object.hasOwn(subjectNames,g?.subject)?g.subject:"science"}));
 }

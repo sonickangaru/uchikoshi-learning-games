@@ -1375,6 +1375,17 @@ button,a{-webkit-tap-highlight-color:transparent}
       <a href="#catalog" class="browse-link">ゲームを探す <span aria-hidden="true">↓</span></a>
     </div>
   </section>
+  <section class="release-news" id="science-typing-news" aria-labelledby="typingNewsTitle">
+    <div class="release-copy">
+      <p class="release-date">お知らせ <time datetime="2026-12-25">12月25日</time></p>
+      <h2 id="typingNewsTitle">サイエンスタイピングがリニューアル！</h2>
+      <p>新モード「校長の話を終わらせろ！」が登場。理科の問題に答えて、30分の話をどこまで短くできる？</p>
+    </div>
+    <div class="release-actions">
+      <a class="browse-link" id="typingModeLink" href="https://science-type-rush.sonickangaru.chatgpt.site/#assembly" target="_blank" rel="noopener">新モードで遊ぶ <span aria-hidden="true">↗</span></a>
+      <a class="release-ranking" href="https://science-type-rush.sonickangaru.chatgpt.site/#assembly-ranking" target="_blank" rel="noopener">最速ランキングを見る</a>
+    </div>
+  </section>
   <aside id="todaysPick" class="daily-pick" aria-label="今日のおすすめ">
     <div class="daily-label"><span aria-hidden="true">✦</span> 今日のおすすめ</div>
     <div id="pickContent">おすすめを読み込み中…</div>
@@ -2041,7 +2052,8 @@ async function loadGames(){
     if (location.protocol !== "file:" && (!LOCAL_PREVIEW || !localStorage.getItem("uchikoshi_universal_games"))) {
       try {
         const {addNovemberGames} = await import("./catalog/november-2026.js");
-        games = addNovemberGames(games);
+        const {renewScienceTyping} = await import("./catalog/science-type-rush.js");
+        games = renewScienceTyping(addNovemberGames(games));
       } catch (catalogError) {
         console.warn("Public catalog unavailable:", catalogError);
       }
@@ -2745,6 +2757,10 @@ function trackLinkedGame(e){
   if(link)trackPlay(link.dataset.gameId);
 }
 $("todaysPick").addEventListener("click",trackLinkedGame);
+$("typingModeLink").addEventListener("click",e=>{
+  const game=games.find(g=>g.url===e.currentTarget.origin+"/");
+  if(game)trackPlay(game.id);
+});
 $("hotList").addEventListener("click",trackLinkedGame);
 $("sortOrder").onchange=()=>{visibleGameLimit=18;render()};
 $("resetFilters").onclick=()=>{

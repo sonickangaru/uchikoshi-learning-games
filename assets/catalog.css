@@ -21,6 +21,14 @@ body{background:radial-gradient(ellipse at 85% 5%,#161e37 0,transparent 430px),#
 .arcade-intro p{color:#d0dbeb;margin:15px 0 20px;font-size:15px;line-height:1.75}
 .browse-link,.card .play{display:inline-flex;align-items:center;justify-content:center;gap:16px;border:0;border-radius:9px;text-decoration:none;color:#0a2527;background:var(--aqua);font-size:14px;letter-spacing:.01em;font-weight:850;padding:9px 16px;min-height:40px}
 .browse-link:hover,.card .play:hover{background:#bafbed;color:#102626}
+.release-news{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px clamp(16px,3vw,38px);background:linear-gradient(105deg,#173338,#14253a);border:1px solid #3c625e;border-inline-start:4px solid var(--aqua)}
+.release-copy h2{margin:4px 0;font-size:clamp(19px,2.3vw,27px);line-height:1.35;color:var(--paper)}
+.release-copy p{margin:0;color:#d2e3e8;font-size:14px;line-height:1.6}
+.release-copy .release-date{font-weight:800;color:var(--aqua);font-size:12px}
+.release-date time{margin-inline-start:8px;color:#beccd6;font-weight:500}
+.release-actions{display:flex;flex-shrink:0;flex-direction:column;align-items:center;gap:2px}
+.release-actions a{min-height:44px}
+.release-ranking{display:inline-flex;align-items:center;color:#c4f4e9;font-size:14px;text-underline-offset:4px}
 .daily-pick{display:flex;align-items:center;gap:18px;background:linear-gradient(95deg,#17253b,#152034);border:1px solid #34425d;border-top:0;border-radius:0 0 17px 17px;padding:10px clamp(15px,3vw,38px);color:var(--sub);font-size:13px}
 .daily-pick[hidden]{display:none}
 .daily-label{display:flex;align-items:center;gap:8px;font-weight:800;white-space:nowrap;color:#f5c792}
@@ -106,6 +114,8 @@ body{background:radial-gradient(ellipse at 85% 5%,#161e37 0,transparent 430px),#
   .arcade-intro p{font-size:13px;margin:10px 0 14px}
   .arcade-art{left:59%;background-position:71% center;mask-image:linear-gradient(90deg,transparent,#000 15%)}
   .browse-link{font-size:13px;min-height:36px;padding:7px 10px}
+  .release-news{flex-direction:column;align-items:flex-start;gap:9px;padding:13px 14px}
+  .release-actions{flex-direction:row;flex-wrap:wrap;gap:0 14px}
   .daily-pick{gap:6px;flex-wrap:wrap;padding:8px 13px}
   .daily-label{font-size:12px}
   #pickContent{flex-basis:100%}
