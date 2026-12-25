@@ -1379,12 +1379,9 @@ button,a{-webkit-tap-highlight-color:transparent}
     <div class="release-copy">
       <p class="release-date">お知らせ <time datetime="2026-12-25">12月25日</time></p>
       <h2 id="typingNewsTitle">サイエンスタイピングがリニューアル！</h2>
-      <p>新モード「校長の話を終わらせろ！」が登場。理科の問題に答えて、30分の話をどこまで短くできる？</p>
+      <p>中1〜中3の理科をタイピングで復習。学年と単元を選んだら、60秒で何問答えられるか挑戦しよう。</p>
     </div>
-    <div class="release-actions">
-      <a class="browse-link" id="typingModeLink" href="https://science-type-rush.sonickangaru.chatgpt.site/#assembly" target="_blank" rel="noopener">新モードで遊ぶ <span aria-hidden="true">↗</span></a>
-      <a class="release-ranking" href="https://science-type-rush.sonickangaru.chatgpt.site/#assembly-ranking" target="_blank" rel="noopener">最速ランキングを見る</a>
-    </div>
+    <a class="browse-link" id="typingHomeLink" href="https://science-type-rush.sonickangaru.chatgpt.site/" target="_blank" rel="noopener">タイピングで遊ぶ <span aria-hidden="true">↗</span></a>
   </section>
   <aside id="todaysPick" class="daily-pick" aria-label="今日のおすすめ">
     <div class="daily-label"><span aria-hidden="true">✦</span> 今日のおすすめ</div>
@@ -2757,8 +2754,8 @@ function trackLinkedGame(e){
   if(link)trackPlay(link.dataset.gameId);
 }
 $("todaysPick").addEventListener("click",trackLinkedGame);
-$("typingModeLink").addEventListener("click",e=>{
-  const game=games.find(g=>g.url===e.currentTarget.origin+"/");
+$("typingHomeLink").addEventListener("click",e=>{
+  const game=games.find(g=>g.url===e.currentTarget.href);
   if(game)trackPlay(game.id);
 });
 $("hotList").addEventListener("click",trackLinkedGame);
